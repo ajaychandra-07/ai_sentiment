@@ -1,0 +1,4 @@
+textblob
+matplotlib
+wordcloud
+nltk
